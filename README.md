@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @Brandywine73
-- 👀 I’m interested in pets, interested in and I enjoy being outside most of the time. music.
-- 🌱 I’m currently learning how to write a read.me
-- 💞️ I’m looking to collaborate on anything I can't mess up.
-- 📫 How to reach me Twitter @Brandyworleym1 
+# Hi, I'm Brandywine73 👋
 
-YouTube @ omgbw73@gmail.com
+I'm a GitHub learner who enjoys pets, music, and spending time outdoors.
 
-<!---
-Brandywine73/Brandywine73 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🌱 Currently learning
+
+- Writing README and profile documentation
+- Building confidence with GitHub and version control
+- Exploring projects where I can learn safely and collaborate
+
+## 🤝 Interests
+
+- 🐾 Pets
+- 🌿 Being outdoors
+- 🎵 Music
+
+## 🌐 Find me
+
+- GitHub: [@Brandywine73](https://github.com/Brandywine73)
+- Twitter: [@Brandyworleym1](https://twitter.com/Brandyworleym1)
+- YouTube: `omgbw73@gmail.com`
+
+Thanks for stopping by — feel free to say hello or share something interesting to work on!
